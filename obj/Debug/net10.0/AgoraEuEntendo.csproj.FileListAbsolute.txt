@@ -1,0 +1,14 @@
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\bin\Debug\net10.0\AgoraEuEntendo.exe
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\bin\Debug\net10.0\AgoraEuEntendo.deps.json
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\bin\Debug\net10.0\AgoraEuEntendo.runtimeconfig.json
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\bin\Debug\net10.0\AgoraEuEntendo.dll
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\bin\Debug\net10.0\AgoraEuEntendo.pdb
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\obj\Debug\net10.0\AgoraEuEntendo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\obj\Debug\net10.0\AgoraEuEntendo.AssemblyInfoInputs.cache
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\obj\Debug\net10.0\AgoraEuEntendo.AssemblyInfo.cs
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\obj\Debug\net10.0\AgoraEuEntendo.csproj.CoreCompileInputs.cache
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\obj\Debug\net10.0\AgoraEuEntendo.dll
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\obj\Debug\net10.0\refint\AgoraEuEntendo.dll
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\obj\Debug\net10.0\AgoraEuEntendo.pdb
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\obj\Debug\net10.0\AgoraEuEntendo.genruntimeconfig.cache
+C:\Users\kaue6\OneDrive\Documentos\AgoraEuEntendo\obj\Debug\net10.0\ref\AgoraEuEntendo.dll
